@@ -17,7 +17,7 @@ Description: A high-performance application designed to automate the extraction 
 
 Impact: Transforms raw data into scalable business intelligence for data-driven decision-making.<br>🔍 Google Search AnalysisTech Stack: Python, Pandas, Matplotlib, Seaborn, Jupyter Description: Conducted comprehensive Exploratory Data Analysis (EDA) on Google datasets to identify seasonal search patterns and user behavior trends.Impact: Delivered actionable insights through optimized data cleaning and visualization.<br><br>🌧️ Rainwater Harvesting Tracking (Sustainovation Hackathon)Tech Stack: Python, IoT Sensors Description: Developed a functional prototype at Amity University Noida focused on sustainable technology solutions.Impact: Built a scalable platform for tracking rainwater harvesting during an intensive 30-hour sprint.<br><br>💼 Professional Experience & Education
 
-B.Tech (Hons.) in Computer Science (Data Science) – CSVTU, Bhilai (2024–2028) 
+B.Tech (Hons.) in Computer Science (Data Science) – CSVTU, Bhilai (2024-2028) 
 
 
 Internshala Student Partner (ISP) – Gurgaon (Jan 2025 – Feb 2025) 
